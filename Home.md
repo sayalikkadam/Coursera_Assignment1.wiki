@@ -1,0 +1,29 @@
+<html>
+	<head>
+		<link rel="stylesheet" type="text/css" href="E:\Courera\html-css-javascript-for-web-developers\Assignment1\mystyle1.css">
+	</head>
+
+	<body>
+
+		<h1>Our Menu</h1>
+		
+			<div id="one">
+				<div id="h11">Chicken</div>
+				</br>
+				A chicken (Gallus gallus domesticus) is a kind of domesticated bird. </br>It is raised widely for its meat and eggs.</br>There are 24 billion chickens worldwide
+			</div>
+
+			<div id="two">
+				<div id="h12">Beef</div>
+				</br>
+				Beef is the culinary name for meat from cattle. </br>Beef can be harvested from bulls, heifers or steers.</br> Its acceptability as a food source varies in different parts of the world.
+			</div>
+
+			<div id="three">
+				<div id="h13">Sushi</div>
+				</br>
+				Sushi is a type of food preparation originating in Japan, consisting of cooked vinegared rice combined with other ingredients such as seafood, meat, vegetables and sometimes tropical fruits.</div>
+			
+		
+	</body>
+</html>
